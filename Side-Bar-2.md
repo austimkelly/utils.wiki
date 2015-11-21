@@ -1,0 +1,1 @@
+![](http://wgil.com/v3/wp-content/uploads/2014/02/Lincoln.jpg)
